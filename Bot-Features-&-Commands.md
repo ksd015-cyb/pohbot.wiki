@@ -7,7 +7,7 @@ phobot is a bot that allows you to tip and make payments to any a user with your
 
 * **$tip:** tip to another user
 * **$bal:** show balance of current tokens
-* **$deposit:**deposit funds from external source
+* **$deposit:** deposit funds from external source
 * **$withdraw**: withdraw tokens from account(in dev)
 * **$currencies:** list of tokens supported
 * **$help:** show what the bot does and show list of commands
