@@ -25,7 +25,9 @@ Check you balance in your account.
 **Command Format:**
 
 $bal TokenSymbol
+
 $bals 
+
 (for all the tokens in the pohbot)
 
 ### Deposit
