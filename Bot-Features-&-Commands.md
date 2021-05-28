@@ -23,6 +23,7 @@ $tip TokenAmount TokenSymbol @user1 @user2 @userN
 Check you balance in your account.
 
 **Command Format:**
+
 $bal TokenSymbol
 $bals 
 (for all the tokens in the pohbot)
@@ -31,6 +32,7 @@ $bals
 Deposit Solana(SOL) funds to the pohbot account using solana wallet.
 
 **Command Format:**
+
 $deposit TokenAmount TokenSymbol WalletAddress
 
 ### Withdraw**
