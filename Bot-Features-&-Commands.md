@@ -6,7 +6,7 @@ phobot is a bot that allows you to tip and make payments to any a user with your
 ## Features:
 
 * $tip: tip to another user
-* $bals: show balance of current tokens
+* $bal: show balance of current tokens
 * $deposit: deposit funds from external source
 * $airdrop: 
 * $currencies: list of tokens supported
@@ -16,3 +16,12 @@ phobot is a bot that allows you to tip and make payments to any a user with your
 ### Tip
 When you want to tip users. You will need to have enough correct amount in your balance to use tip.
 Command Format:
+$tip TokenAmount TokenSymbol @user1 @user2 @userN
+
+### Balance
+Check you balance in your account
+Command Format:
+$bal TokenSymbol
+$bals
+
+### Deposit
